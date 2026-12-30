@@ -46,11 +46,13 @@ a{color:inherit;text-underline-offset:.2em}
 .board{background:var(--tone)}
 .board h2{margin-bottom:32px}
 .board ul{list-style:none;margin:0;padding:0}
-.board li{display:grid;grid-template-columns:minmax(0,1.25fr) 8.5rem minmax(0,1.5fr);gap:4px 32px;padding:20px 0;border-top:1px solid var(--line);align-items:baseline}
+.board li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);grid-template-rows:auto 1fr;gap:14px 40px;padding:28px 0;border-top:1px solid var(--line);align-items:start}
 .place{font-size:22px;font-weight:700;line-height:1.3}
 .role{color:var(--dim);display:block;margin-top:4px}
 .size{color:var(--cyan);font-variant-numeric:tabular-nums}
 .size b{display:block;font-size:28px;line-height:1.15}
+.did{grid-column:2;grid-row:1/3;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px;font-size:16px;line-height:1.55}
+.did b{display:block;color:var(--cyan);font-size:15px;margin-bottom:2px}
 .other{border-top:1px solid var(--line);padding-top:20px;color:var(--dim);max-width:none}
 /* 만든 것 */
 #systems{background:var(--tone)}
@@ -84,7 +86,7 @@ dialog::backdrop{background:rgb(1 5 10/.88)}
 dialog img{display:block;width:min(1600px,96vw)}
 dialog button{position:sticky;top:0;left:0;display:block;width:100%;padding:10px;border:0;background:var(--deep);color:var(--ink);font:700 16px "IBM Plex Sans KR","Pretendard KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;cursor:pointer}
 @media(max-width:820px){
- .board li{grid-template-columns:minmax(0,1fr) auto}.board .did{grid-column:1/-1;margin-top:6px}.size{text-align:right;max-width:8.5rem}
+ .board li{grid-template-columns:minmax(0,1fr) auto}.board .did{grid-column:1/-1;grid-row:auto;margin-top:6px}.size{text-align:right;max-width:8.5rem}
  .phead,dl div{grid-template-columns:minmax(0,1fr)}
  .steps{grid-template-columns:repeat(4,minmax(0,1fr))}
  dialog img{width:1100px;max-width:none}dialog button{width:96vw}
@@ -92,7 +94,7 @@ dialog button{position:sticky;top:0;left:0;display:block;width:100%;padding:10px
 @media(max-width:640px){
  .hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:128px 48px;gap:12px}
  #place{order:-1;width:min(70%,260px)}
- .shots{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .did{grid-template-columns:minmax(0,1fr);gap:10px}.did div{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:12px}.did b{margin:0}.shots{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
  .bar nav{gap:0 13px;font-size:15px}.place{font-size:20px}.size b{font-size:24px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -127,11 +129,11 @@ h1{font-size:clamp(32px,4vw,50px);line-height:1.3}
 <section class="board" id="career"><div class="wrap">
 <h2>인사 경력 12년 8개월</h2>
 <ul>
-<li><div><span class="place">HDC 리조트</span><span class="role">법인 인사팀 팀장(차장), 2022–2023</span></div><div class="size"><b>3→1</b>임금 체계 통합</div><div class="did">직원 350명 이상, 협력업체 인력 500명 이상의 인사를 총괄했습니다. 수당 항목을 15개에서 5개로 줄이고, 승진 최소 연한을 7년에서 3년으로 단축했으며, 취업규칙을 전면 개정했습니다.</div></li>
-<li><div><span class="place">페어몬트 앰배서더 서울</span><span class="role">인재문화팀 차장, 2020–2022</span></div><div class="size"><b>200+</b>6개월 내 채용</div><div class="did">신규 사업장의 인사 조직과 제도를 처음부터 세웠습니다. 취업규칙과 인사 규정을 제정하고, 노사협의회를 설치하고, 임금 테이블과 인건비 예측 모델을 만들었습니다.</div></li>
-<li><div><span class="place">안다즈 서울 강남</span><span class="role">인사부 과장, 2019–2020</span></div><div class="size"><b>0건</b>오픈 기간 노무 이슈</div><div class="did">취업규칙과 인사 규정을 직접 작성해 노동청 신고까지 마쳤습니다. 인사 데이터베이스와 평가 제도를 구축하고 급여와 휴가를 관리했습니다.</div></li>
-<li><div><span class="place">JW 메리어트 서울</span><span class="role">인사부 과장, 2016–2019</span></div><div class="size"><b>20%</b>인건비 절감</div><div class="did">영업 중단과 조직 재설계 기간에 고용 안정 100%를 유지하고 노사 분쟁 0건을 기록했습니다. HRIS 도입을 이끌고 성과 중심으로 보상 기준을 개편했습니다.</div></li>
-<li><div><span class="place">그랜드 하얏트 인천</span><span class="role">인사부 사원 입사, 대리 승진, 2011–2016</span></div><div class="size"><b>600+</b>교대근무 직원 인사 운영</div><div class="did">전사 HR ERP 구축 PM을 맡아 급여, 수당, 연차 관리를 자동화했습니다. 노동조합과의 임금·단체협상에 참여하고, 채용 행사 한 번으로 150명 이상을 채용했습니다.</div></li>
+<li><div><span class="place">HDC 리조트</span><span class="role">법인 인사팀 팀장(차장), 2022–2023</span></div><div class="size"><b>3→1</b>임금 체계 통합</div><div class="did"><div><b>노사·규정</b><span>취업규칙·인사 규정 전면 개정, 노사협의회 운영, 분쟁·징계 처리</span></div><div><b>보상·인건비</b><span>임금 체계 통합, 수당 15개→5개, 선택적 복리후생, 인건비 예산</span></div><div><b>채용</b><span>100여 개 대학 산학협력, 기업 페이지 조회수 175.6% 증가</span></div><div><b>평가·교육</b><span>360도 다면평가, 승진 최소 연한 7년→3년, 온보딩 재정립</span></div><div><b>HR 시스템</b><span>전사 근태관리 시스템 구축 참여, 직원 교육</span></div><div><b>조직문화·복지</b><span>퇴직 원인 분석, 리텐션 프로그램 운영</span></div></div></li>
+<li><div><span class="place">페어몬트 앰배서더 서울</span><span class="role">인재문화팀 차장, 2020–2022</span></div><div class="size"><b>200+</b>6개월 내 채용</div><div class="did"><div><b>노사·규정</b><span>취업규칙·인사 규정 제정 및 신고, 노사협의회 설치</span></div><div><b>보상·인건비</b><span>임금 테이블, 정원 예산, 인건비 예측 모델 구축</span></div><div><b>채용</b><span>2,000명 이상 참가한 채용 박람회, 50여 개 대학 산학협력</span></div><div><b>평가·교육</b><span>신규 입사자 교육 체계 설계 및 실행</span></div><div><b>조직문화·복지</b><span>직원 만족도 4.8 / 5.0, 직원 시설 설계, 외국인 임원 지원</span></div></div></li>
+<li><div><span class="place">안다즈 서울 강남</span><span class="role">인사부 과장, 2019–2020</span></div><div class="size"><b>0건</b>오픈 기간 노무 이슈</div><div class="did"><div><b>노사·규정</b><span>취업규칙·인사 규정 직접 작성 및 신고, 근로시간 관리</span></div><div><b>보상·인건비</b><span>급여·수당·휴가 관리, 시장 기준 처우 설계</span></div><div><b>채용</b><span>런칭 전후 단계별 채용 및 인력 배치</span></div><div><b>평가·교육</b><span>유연한 성과 평가 제도 도입</span></div><div><b>HR 시스템</b><span>인사 데이터베이스 구축, 인사 지표 분석</span></div><div><b>조직문화·복지</b><span>글로벌 기준과 국내 문화를 융합한 조직문화</span></div></div></li>
+<li><div><span class="place">JW 메리어트 서울</span><span class="role">인사부 과장, 2016–2019</span></div><div class="size"><b>20%</b>인건비 절감</div><div class="did"><div><b>노사·규정</b><span>노사 분쟁 0건, 고용 안정 100%, 규정 업데이트</span></div><div><b>보상·인건비</b><span>성과 중심 보상 기준 개편, 임금 조사 기반 인상안</span></div><div><b>채용</b><span>50여 개 대학 채용 경로, 성수기 유연 인력 운영</span></div><div><b>평가·교육</b><span>평가·승진 프로세스 재설계, 대규모 재교육</span></div><div><b>HR 시스템</b><span>HRIS 도입 리드, 디지털 근태관리 시스템 도입</span></div><div><b>조직문화·복지</b><span>퇴직 원인 분석, 타운홀 미팅, 직원 감사의 주간</span></div></div></li>
+<li><div><span class="place">그랜드 하얏트 인천</span><span class="role">인사부 사원 입사, 대리 승진, 2011–2016</span></div><div class="size"><b>600+</b>교대근무 직원 인사 운영</div><div class="did"><div><b>노사·규정</b><span>노동조합과 임금·단체협상 참여, 소송·분쟁 대응</span></div><div><b>보상·인건비</b><span>정원 예산, 인건비 예측, 임금 인상안, 4대 보험</span></div><div><b>채용</b><span>채용 행사 1회로 150명 이상 채용, 직원 유지율 85%</span></div><div><b>평가·교육</b><span>KPI 평가 운영, HR 팀원 멘토링</span></div><div><b>HR 시스템</b><span>전사 HR ERP 구축 PM, 급여·수당·연차 자동화</span></div><div><b>조직문화·복지</b><span>사원 복지, 동호회, CSR, 외국인 임원 지원</span></div></div></li>
 </ul>
 <p class="other">그 외 경력: 캐나다 사쿠라 스시 &amp; 그릴 매니저(2024–2026), 수원과학대학교 겸임교수(2022–2023, 재직 중 겸임), 아웃백 스테이크하우스 호주 매니저(2005–2008)</p>
 </div></section>
